@@ -12,3 +12,6 @@ https://stackoverflow.com/questions/31490663/effectively-using-association-popul
 This more recent talk shows that using .populate() is fine and avoids the (N + 1) problem
 https://www.youtube.com/watch?v=F7DibDrqrjw&feature=youtu.be&t=8m57s
 (The talk is not too optimistic about the waterline ORM though) 
+
+"The most common performance bottleneck in production Sails applications is the database. Over the lifetime of an application with a growing user base, it becomes increasingly important to set up good indexes on your tables/collections, and to use queries which return paginated results. Eventually as your production database grows to contain tens of millions of records, you will start to locate and optimize slow queries by hand (either by calling .query() or .native(), or by using the underlying database driver from NPM)."
+- the sails docs (http://sailsjs.com/documentation/concepts/deployment/faq)
