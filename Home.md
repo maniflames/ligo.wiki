@@ -8,3 +8,7 @@ One of the critea for this assignment is to avoid Lazy Loading (N + 1). I am pre
 
 This question hints that .populate() uses a lazy loading technique.
 https://stackoverflow.com/questions/31490663/effectively-using-association-population-in-sailsjs
+
+This more recent talk shows that using .populate() is fine and avoids the (N + 1) problem
+https://www.youtube.com/watch?v=F7DibDrqrjw&feature=youtu.be&t=8m57s
+(The talk is not too optimistic about the waterline ORM though) 
